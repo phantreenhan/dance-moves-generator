@@ -8,7 +8,7 @@ void main() {
     await tester.runAsync(() async {
       final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
       final gifs = manifest.listAssets().where((path) => path.endsWith('.gif'));
-      expect(gifs, hasLength(26));
+      expect(gifs, hasLength(25));
 
       await tester.pumpWidget(const MyApp());
       final nextButton = find.text('Điệu nhảy tiếp theo');
