@@ -59,6 +59,7 @@ flutter:
 
   assets:
     - "assets/26 điệu nhảy GIF/"
+    - assets/dance_3d/
     - assets/music/
 
   # An image asset can refer to one or more resolution-specific "variants", see
